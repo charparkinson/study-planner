@@ -49,7 +49,7 @@
 
 > 🚧 WIP
 > 
->> I am aiming to have this project completed by **October 1st 2026**
+>> I am aiming to have this project completed by **December 31st 2026**
 
 ---
 
@@ -63,5 +63,4 @@
 - [x] User can adjust the task deadline (eg: extensions)
 - [x] User can mark tasks as complete and incomplete
 - [x] Current time and date will be shown on the planner
-
 ---
