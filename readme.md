@@ -49,7 +49,7 @@
 
 > 🚧 WIP
 > 
->> I am aiming to have this project completed by **October 1st 2026**
+>> I am aiming to have this project completed by **December 31st 2026**
 
 ---
 
@@ -57,11 +57,10 @@
 
 > 🚨 I am currently working on Version 1 of this study planner
 
-- [ ] User can create a task
-- [ ] Tasks are ordered by deadlines (task due tomorrow > task due in 7 days)
-- [ ] If multiple tasks have the same deadline, order them alphabetically
-- [ ] User can adjust the task deadline (eg: extensions)
-- [ ] User can tick and untick tasks when completed
-- [ ] Current time and date will be shown on the planner
-
+- [x] User can create a task
+- [x] Tasks are ordered by deadlines (task due tomorrow > task due in 7 days)
+- [x] If multiple tasks have the same deadline, order them alphabetically
+- [x] User can adjust the task deadline (eg: extensions)
+- [x] User can mark tasks as complete and incomplete
+- [x] Current time and date will be shown on the planner
 ---
