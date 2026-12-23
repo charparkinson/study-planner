@@ -36,4 +36,41 @@ nav {
 
 main {
     grid-area: main;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 25px;
+}
+
+.tasks {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.task::before {
+content: "";
+position: absolute;
+left: 65px;
+top: 0;
+bottom: 0;
+border-left: 1px solid black;
+}
+
+.task {
+display: flex;
+align-items: center;
+gap: 15px;
+border: 1px solid black;
+border-radius: 999px;
+padding: 10px;
+position: relative;
+}
+
+.task-date {
+width: 55px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-shrink: 0;
 }
